@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renato | Portfólio</title>
+
+    <!-- Aqui eu conecto o arquivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho com o menu de navegação, fica fixo no topo em todas as seções -->
+    <header>
+        <div class="cabecalho-container">
+            <h1 class="logo"><a href="#">Renato</a></h1>
+
+            <!-- Botão do menu hamburguer, só aparece no celular -->
+            <button id="botao-menu" aria-label="Abrir menu">☰</button>
+
+            <nav id="menu-nav">
+                <ul>
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botão para trocar entre tema claro e escuro -->
+            <button id="botao-tema">🌙 Modo escuro</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Seção 1: Sobre mim -->
+        <section id="sobre" class="secao">
+            <div class="conteudo">
+                <h2>Sobre mim</h2>
+                <p>
+                    Olá! Me chamo Renato, tenho 39 anos e sou de Rio Grande do Sul.
+                    Sou empreendedor na área de desenvolvimento de sites, atuando
+                    com criação de páginas em WordPress e Elementor desde 2020.
+                    Atualmente também estou aprofundando meus conhecimentos em
+                    programação web, estudando Engenharia de Software.
+                </p>
+                <p>
+                    Gosto de criar projetos digitais, trabalhar com marketing
+                    online e desenvolver soluções para pequenos negócios locais.
+                    Nas horas livres, treino musculação em casa e curto passar
+                    tempo com a família.
+                </p>
+
+                <h3>Hobbies</h3>
+                <ul class="lista-hobbies">
+                    <li>Musculação e treino em casa</li>
+                    <li>Criação de conteúdo digital</li>
+                    <li>Tecnologia e novos projetos</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Seção 2: Formação -->
+        <section id="formacao" class="secao secao-alternativa">
+            <div class="conteudo">
+                <h2>Formação</h2>
+
+                <div class="item-formacao">
+                    <h3>Engenharia de Software</h3>
+                    <p class="instituicao">Uninter, Centro Universitário</p>
+                    <p class="periodo">Em andamento</p>
+                    <p>
+                        Curso voltado para o desenvolvimento de sistemas e
+                        aplicações web, onde venho aprendendo os fundamentos
+                        de HTML, CSS, JavaScript e lógica de programação.
+                    </p>
+                </div>
+
+                <div class="item-formacao">
+                    <h3>Experiência prática</h3>
+                    <p class="instituicao">PS Sites, Desenvolvimento Web</p>
+                    <p class="periodo">Desde 2020</p>
+                    <p>
+                        Atuação na criação de sites para pequenos e médios
+                        negócios, com foco em WordPress, Elementor e
+                        estratégias de presença digital.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Portfólio -->
+        <section id="portfolio" class="secao">
+            <div class="conteudo">
+                <h2>Portfólio</h2>
+                <p>Alguns dos projetos que desenvolvi:</p>
+
+                <div class="grade-projetos">
+                    <div class="card-projeto">
+                        <h3>Ferragem Comercial Goiás</h3>
+                        <p>
+                            Site institucional desenvolvido para loja de
+                            ferragens, com apresentação de produtos e
+                            informações de contato.
+                        </p>
+                        <a href="https://goiasferragem.com.br/" target="_blank">Ver projeto</a>
+                    </div>
+
+                    <div class="card-projeto">
+                        <h3>Tchê Achei</h3>
+                        <p>
+                            Plataforma de diretório de negócios locais do
+                            Rio Grande do Sul, conectando clientes a
+                            prestadores de serviço da região.
+                        </p>
+                        <a href="https://tcheachei.online" target="_blank">Ver projeto</a>
+                    </div>
+
+                    <div class="card-projeto">
+                        <h3>PS Sites</h3>
+                        <p>
+                            Empresa própria de criação de sites, focada em
+                            entregar páginas rápidas e funcionais para
+                            pequenos negócios.
+                        </p>
+                        <a href="https://tcheachei.online/empresa/pssites/" target="_blank">Ver projeto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Contato -->
+        <section id="contato" class="secao secao-alternativa">
+            <div class="conteudo">
+                <h2>Contato</h2>
+                <p>Preencha o formulário abaixo para falar comigo:</p>
+
+                <form id="formulario-contato">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                    <label for="email">E-mail</label>
+                    <input type="text" id="email" name="email" placeholder="Digite seu e-mail">
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+
+                    <button type="submit">Enviar mensagem</button>
+
+                    <!-- Aqui vai aparecer a mensagem de erro ou sucesso -->
+                    <p id="resposta-formulario"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Renato. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Conecto o arquivo de javascript por último, assim a página carrega mais rápido -->
+    <script src="script.js"></script>
+</body>
+</html>

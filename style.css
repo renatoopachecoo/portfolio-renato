@@ -1,0 +1,348 @@
+/* ===========================
+   RESET BÁSICO
+   Remove espaçamentos padrão do navegador para ter mais controle
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #2b2b2b;
+    background-color: #ffffff;
+
+    /* transição suave quando trocar de tema */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* ===========================
+   CABEÇALHO / MENU
+=========================== */
+header {
+    background-color: #1b2a4a; /* azul marinho escuro */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.cabecalho-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    color: #ffffff;          /* Força a cor branca */
+    text-decoration: none;   /* Remove o risco embaixo do nome */
+}
+
+/* Garante que o nome continue branco mesmo depois de clicado ou visitado */
+.logo a:visited, 
+.logo a:active, 
+.logo a:hover {
+    color: #ffffff;          /* Mantém o branco em qualquer situação */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+nav ul li a:hover {
+    color: #39ff8f; /* verde neon no hover */
+}
+
+#botao-tema {
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+#botao-tema:hover {
+    background-color: #39ff8f;
+    color: #1b2a4a;
+    border-color: #39ff8f;
+}
+
+/* Botão do menu hamburguer, escondido no desktop */
+#botao-menu {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* ===========================
+   SEÇÕES
+=========================== */
+main {
+    /* espaço no topo para o conteúdo não ficar embaixo do menu fixo */
+    padding-top: 80px;
+}
+
+.secao {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+/* alterna a cor de fundo entre seções para criar contraste visual */
+.secao-alternativa {
+    background-color: #f4f4f4;
+}
+
+.conteudo {
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.secao h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #1b2a4a;
+    border-bottom: 3px solid #39ff8f;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.secao p {
+    margin-bottom: 15px;
+}
+
+.lista-hobbies {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.lista-hobbies li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.lista-hobbies li::before {
+    content: "✔";
+    color: #39ff8f;
+    position: absolute;
+    left: 0;
+}
+
+/* ===========================
+   FORMAÇÃO
+=========================== */
+.item-formacao {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid #39ff8f;
+}
+
+.item-formacao h3 {
+    color: #2164f7;
+    margin-bottom: 5px;
+}
+
+.instituicao {
+    font-weight: bold;
+}
+
+.periodo {
+    font-style: italic;
+    color: #666666;
+    margin-bottom: 10px;
+}
+
+/* ===========================
+   PORTFÓLIO
+=========================== */
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card-projeto {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-projeto h3 {
+    color: #2164f7;
+    margin-bottom: 10px;
+}
+
+.card-projeto a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #2164f7;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #39ff8f;
+}
+
+/* ===========================
+   FORMULÁRIO DE CONTATO
+=========================== */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+
+form label {
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #1b2a4a;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+form button:hover {
+    background-color: #39ff8f;
+    color: #1b2a4a;
+}
+
+#resposta-formulario {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* classes que o JavaScript vai usar para mostrar sucesso ou erro */
+.mensagem-sucesso {
+    color: #1b8a4a;
+}
+
+.mensagem-erro {
+    color: #c0392b;
+}
+
+/* ===========================
+   RODAPÉ
+=========================== */
+footer {
+    background-color: #1b2a4a;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===========================
+   TEMA ESCURO
+   Aplicado quando o JavaScript adiciona a classe "tema-escuro" no body
+=========================== */
+body.tema-escuro {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.tema-escuro .secao-alternativa {
+    background-color: #1c1c1c;
+}
+
+body.tema-escuro .item-formacao,
+body.tema-escuro .card-projeto {
+    background-color: #1f1f1f;
+    color: #e0e0e0;
+}
+
+body.tema-escuro .secao h2 {
+    color: #ffffff;
+}
+
+body.tema-escuro form input,
+body.tema-escuro form textarea {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border-color: #444444;
+}
+
+/* ===========================
+   RESPONSIVIDADE (TELAS MENORES)
+=========================== */
+@media (max-width: 768px) {
+
+    #botao-menu {
+        display: block;
+    }
+
+    nav#menu-nav {
+        display: none;
+        width: 100%;
+        order: 3;
+    }
+
+    /* quando o JavaScript adicionar essa classe, o menu aparece */
+    nav#menu-nav.menu-aberto {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+        text-align: center;
+    }
+
+    nav ul li {
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 12px 0;
+    }
+
+    .cabecalho-container {
+        flex-wrap: wrap;
+    }
+
+    .secao h2 {
+        font-size: 1.7rem;
+    }
+}
